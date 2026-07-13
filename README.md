@@ -1,16 +1,62 @@
-# Swastik Power website
+# Generator Business Website
 
-The quote form stores leads in a Google Sheet through Google Apps Script. No server or database host is required.
+A modern business website designed to showcase generator products, provide automated load calculation, streamline customer inquiries and much more.
 
-## Connect the quote form to Google Sheets
+## Features
 
-1. Create a Google Sheet named **Swastik Power Website Leads** and copy its ID from the URL (the long value between `/d/` and `/edit`).
-2. In that Sheet choose **Extensions → Apps Script**. Replace the default code with `google-apps-script.gs` from this website package.
-3. Set `SPREADSHEET_ID` in that file. Run `createLeadSheetHeaders` once and authorize it; this adds the correct headings.
-4. Click **Deploy → New deployment → Web app**. Choose **Execute as: Me** and allow access for **Anyone**, then deploy. Copy the production URL that ends in `/exec`.
-5. In `script.js`, replace `PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE` with that `/exec` URL. (The delivered version is already configured with the current Swastik Power deployment URL.)
-6. Upload the website to any static host (Netlify, Cloudflare Pages, Hostinger, etc.).
+* Generator product catalog with detailed specifications
+* Interactive load calculation tool
+* Contact and inquiry form for lead generation
+* Responsive design for desktop and mobile devices
+* Fast, optimized, and user-friendly interface
 
-Every submitted quote will add a row with the timestamp, contact details, requirement and both consent choices. The form requires legal consent; marketing consent remains optional.
+## Installation
 
-Do not use the Apps Script test URL ending in `/dev`; it only works for script editors. Google documents that Apps Script web apps use a `doPost(e)` function to receive POST data and are deployed from **Deploy → New deployment → Web app**. 
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/your-username/your-repository.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd your-repository
+   ```
+
+3. Install dependencies (if required):
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Structure
+
+```text
+├── assets/
+├── css/
+├── js/
+├── images/
+├── pages/
+├── index.html
+└── README.md
+```
+
+## Objectives
+
+* Showcase generator products and technical specifications
+* Assist customers with accurate load estimation
+* Convert visitors into potential customers through inquiry forms
+
+## Future Enhancements
+
+* Product comparison
+* Quote generation
+* Admin dashboard for product management
+* CRM integration
